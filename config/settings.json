@@ -1,0 +1,13 @@
+{
+  "package": "Spotify",
+  "version": "v2.9.3",
+  "buildId": "7c81e3d9",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
