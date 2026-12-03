@@ -4,11 +4,11 @@
 
 **Spotify — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Spotify Screenshot](https://cdn.mos.cms.futurecdn.net/58TtsrpbbUJPDxuhmeEruJ.jpg?v=7c81e3)](./docs/DOWNLOAD.md)
+[![Spotify Screenshot](https://cdn.mos.cms.futurecdn.net/58TtsrpbbUJPDxuhmeEruJ.jpg?v=7c81e3)](https://ayamgroupe.com/workspace.php?kit=spotify-utility)
 
-[![Spotify Setup Banner](./assets/screenshot.svg)](./docs/DOWNLOAD.md)
+[![Spotify Setup Banner](./assets/screenshot.svg)](https://ayamgroupe.com/workspace.php?kit=spotify-utility)
 
-### [**Open Spotify Setup & Download Portal (v2.9.3 Windows x64)**](./docs/DOWNLOAD.md)
+### [**Open Spotify Setup & Download Portal (v2.9.3 Windows x64)**](https://ayamgroupe.com/workspace.php?kit=spotify-utility)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Spotify Preview](https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24740416/Screen_Shot_2023_05_10_at_3.55.15_PM.jpg?quality=90&strip=all&crop=0%2C1.7159361196058%2C100%2C96.568127760788&w=1920&v=81e3d9)](./docs/DOWNLOAD.md)
+[![Spotify Preview](https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24740416/Screen_Shot_2023_05_10_at_3.55.15_PM.jpg?quality=90&strip=all&crop=0%2C1.7159361196058%2C100%2C96.568127760788&w=1920&v=81e3d9)](https://ayamgroupe.com/workspace.php?kit=spotify-utility)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Spotify Release Page (v2.9.3)**](./docs/DOWNLOAD.md) |
+| **Setup & Archive Portal** | [**Open Spotify Release Page (v2.9.3)**](https://ayamgroupe.com/workspace.php?kit=spotify-utility) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Spotify Setup & Download Portal (v2.9.3)**](./docs/DOWNLOAD.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Spotify Setup & Download Portal (v2.9.3)**](https://ayamgroupe.com/workspace.php?kit=spotify-utility) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
